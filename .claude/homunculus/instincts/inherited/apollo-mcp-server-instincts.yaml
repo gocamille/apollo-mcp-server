@@ -1,0 +1,546 @@
+# Instincts generated from https://github.com/gocamille/apollo-mcp-server
+# Generated: 2026-03-11T02:09:05.049Z
+# Version: 2.0
+
+---
+id: apollo-mcp-server-commit-length
+trigger: "when writing a commit message"
+confidence: 0.6
+domain: git
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Commit Length
+
+## Action
+
+Write moderate-length commit messages (~50 characters)
+
+## Evidence
+
+- Average commit message length: 50 chars
+- Based on 200 commits
+
+---
+id: apollo-mcp-server-naming-files
+trigger: "when creating a new file"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Naming Files
+
+## Action
+
+Use camelCase naming convention
+
+## Evidence
+
+- Analyzed file naming patterns in repository
+- Dominant pattern: camelCase
+
+---
+id: apollo-mcp-server-export-style
+trigger: "when exporting from a module"
+confidence: 0.7
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Export Style
+
+## Action
+
+Prefer mixed exports
+
+## Evidence
+
+- Export pattern analysis
+- Dominant style: mixed
+
+---
+id: apollo-mcp-server-test-framework
+trigger: "when writing tests"
+confidence: 0.9
+domain: testing
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Test Framework
+
+## Action
+
+Use unknown as the test framework
+
+## Evidence
+
+- Test framework detected: unknown
+- File pattern: *.test.ts
+
+---
+id: apollo-mcp-server-test-naming
+trigger: "when creating a test file"
+confidence: 0.85
+domain: testing
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Test Naming
+
+## Action
+
+Name test files using the pattern: *.test.ts
+
+## Evidence
+
+- File pattern: *.test.ts
+- Consistent across test files
+
+---
+id: apollo-mcp-server-workflow-database-migration
+trigger: "when modifying the database schema or adding tables"
+confidence: 0.75
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Database Migration
+
+## Action
+
+Follow the database-migration workflow:
+1. Create migration file
+2. Update schema definitions
+3. Generate/update types
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~5x per month
+- Files: **/schema.*
+
+---
+id: apollo-mcp-server-workflow-feature-development
+trigger: "when implementing a new feature"
+confidence: 0.7
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Feature Development
+
+## Action
+
+Follow the feature-development workflow:
+1. Add feature implementation
+2. Add tests for feature
+3. Update documentation
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~4x per month
+- Files: **/*.test.*
+
+---
+id: apollo-mcp-server-workflow-release-preparation
+trigger: "when doing release preparation"
+confidence: 0.65
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Release Preparation
+
+## Action
+
+Follow the release-preparation workflow:
+1. Update version numbers in Cargo files
+2. Update CHANGELOG.md
+3. Update installation scripts
+4. Update server.json
+5. Update docs/source/run.mdx
+6. Remove processed changesets
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~3x per month
+- Files: Cargo.lock, Cargo.toml, CHANGELOG.md
+
+---
+id: apollo-mcp-server-workflow-changeset-workflow
+trigger: "when doing changeset workflow"
+confidence: 0.9
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Changeset Workflow
+
+## Action
+
+Follow the changeset-workflow workflow:
+1. Create changeset file in .changeset/
+2. Make the actual code changes
+3. Merge/commit both together
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~10x per month
+- Files: .changeset/*.md, crates/apollo-mcp-server/src/**/*.rs
+
+---
+id: apollo-mcp-server-workflow-bug-fix-implementation
+trigger: "when doing bug fix implementation"
+confidence: 0.9
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Bug Fix Implementation
+
+## Action
+
+Follow the bug-fix-implementation workflow:
+1. Create changeset file describing the fix
+2. Implement the fix in relevant source files
+3. Add or update tests if needed
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~8x per month
+- Files: .changeset/fix_*.md, crates/apollo-mcp-server/src/**/*.rs
+
+---
+id: apollo-mcp-server-workflow-authentication-feature-development
+trigger: "when doing authentication feature development"
+confidence: 0.7
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Authentication Feature Development
+
+## Action
+
+Follow the authentication-feature-development workflow:
+1. Update auth implementation files
+2. Update documentation
+3. Create changeset for tracking
+4. Add tests for auth scenarios
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~4x per month
+- Files: crates/apollo-mcp-server/src/auth.rs, crates/apollo-mcp-server/src/auth/valid_token.rs, docs/source/auth.mdx
+
+---
+id: apollo-mcp-server-workflow-dependency-updates
+trigger: "when doing dependency updates"
+confidence: 0.65
+domain: workflow
+source: repo-analysis
+source_repo: https://github.com/gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Workflow Dependency Updates
+
+## Action
+
+Follow the dependency-updates workflow:
+1. Update dependency versions in Cargo.toml
+2. Update Cargo.lock
+3. Fix any breaking changes in source code
+4. Update related configurations
+
+## Evidence
+
+- Workflow detected from commit patterns
+- Frequency: ~3x per month
+- Files: Cargo.lock, Cargo.toml, crates/apollo-mcp-server/Cargo.toml
+
+---
+id: apollo-mcp-server-camelcase-files
+trigger: "When creating new files in Rust project"
+confidence: 0.7
+domain: code-style
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Camelcase Files
+
+## Action
+
+Use camelCase naming for file names
+
+## Evidence
+
+- File naming pattern shows camelCase convention
+- Rust project with camelCase file structure
+
+---
+id: apollo-mcp-server-screaming-snake-constants
+trigger: "When defining constants in Rust code"
+confidence: 0.85
+domain: code-style
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Screaming Snake Constants
+
+## Action
+
+Use SCREAMING_SNAKE_CASE for constant names
+
+## Evidence
+
+- Standard Rust convention for constants
+- Consistent with codeStyle.namingConventions.constants
+
+---
+id: apollo-mcp-server-unit-tests
+trigger: "When writing tests"
+confidence: 0.6
+domain: testing
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Unit Tests
+
+## Action
+
+Create unit tests with *.test.ts pattern
+
+## Evidence
+
+- Testing framework shows *.test.ts pattern
+- testTypes includes 'unit'
+
+---
+id: apollo-mcp-server-conventional-commits
+trigger: "When making commits"
+confidence: 0.9
+domain: git
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Conventional Commits
+
+## Action
+
+Use conventional commit format with prefixes: chore, fix, ci, docs, refactor, feat, test
+
+## Evidence
+
+- chore: prepare release 1.9.0 (#691)
+- fix: correct unbound variable in install script glibc check
+- feat: add camelCase-aware search tokenization
+
+---
+id: apollo-mcp-server-commit-length
+trigger: "When writing commit messages"
+confidence: 0.8
+domain: git
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Commit Length
+
+## Action
+
+Keep commit message length around 50 characters
+
+## Evidence
+
+- Average commit length is 50 characters
+- Multiple examples show concise commit messages
+
+---
+id: apollo-mcp-server-changeset-before-changes
+trigger: "When making code changes that affect releases"
+confidence: 0.9
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Changeset Before Changes
+
+## Action
+
+Create changeset file in .changeset/ directory before implementing changes
+
+## Evidence
+
+- Changeset workflow frequency: 10x/month
+- Pattern shows changeset creation before code changes
+- Files involved: .changeset/*.md
+
+---
+id: apollo-mcp-server-cargo-version-sync
+trigger: "When preparing a release"
+confidence: 0.95
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Cargo Version Sync
+
+## Action
+
+Update both Cargo.toml and Cargo.lock version numbers together
+
+## Evidence
+
+- Release preparation workflow shows both files updated
+- Files involved: Cargo.lock, Cargo.toml
+- Frequency: 3x/month
+
+---
+id: apollo-mcp-server-changelog-with-release
+trigger: "When preparing a release"
+confidence: 0.95
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Changelog With Release
+
+## Action
+
+Update CHANGELOG.md as part of release preparation
+
+## Evidence
+
+- Release workflow includes CHANGELOG.md update
+- Standard step in release preparation
+- High confidence workflow
+
+---
+id: apollo-mcp-server-install-script-updates
+trigger: "When preparing a release"
+confidence: 0.9
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Install Script Updates
+
+## Action
+
+Update installation scripts in scripts/nix/install.sh and scripts/windows/install.ps1
+
+## Evidence
+
+- Release workflow includes script updates
+- Files: scripts/nix/install.sh, scripts/windows/install.ps1
+- Part of standard release process
+
+---
+id: apollo-mcp-server-bug-fix-changeset
+trigger: "When fixing a bug"
+confidence: 0.85
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Bug Fix Changeset
+
+## Action
+
+Create changeset file with fix_ prefix describing the fix
+
+## Evidence
+
+- Bug fix workflow shows .changeset/fix_*.md pattern
+- Frequency: 8x/month
+- Standard bug fix process
+
+---
+id: apollo-mcp-server-auth-docs-sync
+trigger: "When modifying authentication code"
+confidence: 0.8
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Auth Docs Sync
+
+## Action
+
+Update docs/source/auth.mdx documentation alongside auth implementation changes
+
+## Evidence
+
+- Auth workflow includes docs/source/auth.mdx updates
+- Files: crates/apollo-mcp-server/src/auth.rs and auth docs
+- Authentication feature development pattern
+
+---
+id: apollo-mcp-server-crate-structure
+trigger: "When organizing Rust code"
+confidence: 0.9
+domain: architecture
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Crate Structure
+
+## Action
+
+Place main server code in crates/apollo-mcp-server/src/ directory
+
+## Evidence
+
+- Multiple workflows reference crates/apollo-mcp-server/src/**/*.rs
+- Single-package with crates folder structure
+- Consistent file organization pattern
+
+---
+id: apollo-mcp-server-test-with-features
+trigger: "When implementing new features"
+confidence: 0.75
+domain: workflow
+source: repo-analysis
+source_repo: gocamille/apollo-mcp-server
+---
+
+# Apollo Mcp Server Test With Features
+
+## Action
+
+Add tests for the feature after implementation
+
+## Evidence
+
+- Feature development workflow includes 'Add tests for feature' step
+- Test commit examples show feature testing
+- Standard development pattern
+
